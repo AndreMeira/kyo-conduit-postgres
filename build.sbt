@@ -10,7 +10,7 @@ lazy val root = project
     scalaVersion        := scala3Version,
     libraryDependencies ++= Seq(
       // core
-      "dev.zio"              %% "zio-prelude"     % "1.0.0-RC48",
+      "dev.zio"              %% "zio-prelude"     % "1.0.0-RC49",
       "io.getkyo"            %% "kyo-prelude"     % "1.0.0-RC7",
       "io.getkyo"            %% "kyo-core"        % "1.0.0-RC7",
       "io.getkyo"            %% "kyo-http"        % "1.0.0-RC7",
