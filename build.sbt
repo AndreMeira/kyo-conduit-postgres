@@ -35,13 +35,13 @@ lazy val root = project
       "com.zaxxer"       % "HikariCP"                   % "7.1.0",
       "com.augustnagro" %% "magnum"                     % "1.3.1",
       "com.augustnagro" %% "magnumpg"                   % "1.3.1",
-      "org.flywaydb"     % "flyway-core"                % "13.13.0",
-      "org.flywaydb"     % "flyway-database-postgresql" % "13.13.0",
+      "org.flywaydb"     % "flyway-core"                % "13.14.0",
+      "org.flywaydb"     % "flyway-database-postgresql" % "13.14.0",
       "io.getkyo"       %% "kyo-sql"                    % "1.0.0-RC7",
       "io.getkyo"       %% "kyo-sql-postgres"           % "1.0.0-RC7",
 
       // config
-      "com.github.pureconfig" %% "pureconfig-core" % "0.17.11",
+      "com.github.pureconfig" %% "pureconfig-core" % "0.17.12",
 
       // json
       "io.circe" %% "circe-generic" % "0.14.17",
