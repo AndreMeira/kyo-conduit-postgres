@@ -25,9 +25,9 @@ lazy val root = project
       "io.getkyo"            %% "kyo-net"         % "1.0.0-RC7" classifier "linux-aarch64",
       "io.getkyo"            %% "kyo-net"         % "1.0.0-RC7" classifier "linux-musl-x86_64",
       "io.getkyo"            %% "kyo-net"         % "1.0.0-RC7" classifier "linux-musl-aarch64",
-      "ch.qos.logback"        % "logback-classic" % "1.6.8",
+      "ch.qos.logback"        % "logback-classic" % "1.6.10",
       "commons-codec"         % "commons-codec"   % "1.23.0",
-      "com.github.jwt-scala" %% "jwt-circe"       % "12.0.0",
+      "com.github.jwt-scala" %% "jwt-circe"       % "12.0.1",
       "com.typesafe"          % "config"          % "1.4.10",
 
       // database
@@ -35,13 +35,13 @@ lazy val root = project
       "com.zaxxer"       % "HikariCP"                   % "7.1.0",
       "com.augustnagro" %% "magnum"                     % "1.3.1",
       "com.augustnagro" %% "magnumpg"                   % "1.3.1",
-      "org.flywaydb"     % "flyway-core"                % "13.13.0",
-      "org.flywaydb"     % "flyway-database-postgresql" % "13.13.0",
+      "org.flywaydb"     % "flyway-core"                % "13.15.0",
+      "org.flywaydb"     % "flyway-database-postgresql" % "13.15.0",
       "io.getkyo"       %% "kyo-sql"                    % "1.0.0-RC7",
       "io.getkyo"       %% "kyo-sql-postgres"           % "1.0.0-RC7",
 
       // config
-      "com.github.pureconfig" %% "pureconfig-core" % "0.17.11",
+      "com.github.pureconfig" %% "pureconfig-core" % "0.17.12",
 
       // json
       "io.circe" %% "circe-generic" % "0.14.17",
@@ -49,7 +49,7 @@ lazy val root = project
       "io.circe" %% "circe-parser"  % "0.14.17",
 
       // test
-      "org.scalameta"     %% "munit"      % "1.3.6"  % Test,
+      "org.scalameta"     %% "munit"      % "1.3.7"  % Test,
       "org.testcontainers" % "postgresql" % "1.21.4" % Test,
     ),
     Compile / mainClass := Some("conduit.application.http.HttpApplication"),
